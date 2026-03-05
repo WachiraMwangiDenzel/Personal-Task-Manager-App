@@ -1,0 +1,294 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: "Lato", sans-serif;
+    background-color: white;
+    /* background-image: linear-gradient(to right, rgb(0, 0, 0), rgb(27, 26, 26)); */
+    /* background-color: rgb(238, 230, 132); */
+}
+
+.container{
+    margin-top: 50px;
+    max-width: 100%;
+    max-height: 100vh;
+    width: 80%;
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.authentication{
+    background-color: rgba(255, 255, 255, 0.129);
+    border-radius: 1px;
+    border: solid rgba(0, 0, 0, 0.188) 1px;
+    padding: 40px 40px 80px 50px;
+    border-radius: 25px;
+}
+
+h1 .welcome-message{
+    font-size: 30px;
+    color: black;
+    margin-top: 0;
+    margin-bottom: 60px;
+    text-align :center;
+}
+
+
+input{
+    background-color: rgba(255, 255, 255, 0.17);
+    color:rgba(0, 0, 0, 0.722);
+    font-size: 15px;
+    border-style: none;
+    border-radius: 20px;
+    padding-left:40px;
+    width: 360px;
+    height: 40px;
+}
+
+.InputData{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    padding-bottom: 40px;
+}
+
+.ButtonContainer{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 10px;
+}
+
+button{
+    padding:13px 25px;
+    border-style: none;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: rgb(0, 128, 128);
+    color: white;
+}
+
+button:hover{
+    color: orange;
+      background-color: rgb(3, 77, 77);
+    cursor: pointer;
+    transition-duration: 5s ease-in-out;
+    /* box-shadow: 2px black;............................. */
+    
+}
+
+.ForgetPassword{
+    align-items: right;
+    padding-bottom: 10px;
+    text-align: right;
+}
+
+.ForgetPassword a{
+    color: rgb(5, 28, 69);
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.SignInUp-Text{
+    text-align: center;
+    font-size: 18px;
+    line-height: 10px;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+
+
+.or{
+    padding-bottom: 15px;
+}
+
+.signInVia{
+    font-size: 19.5px;
+}
+
+
+.SignInUp_Icons{
+    padding-top: 20px;
+    padding-bottom: 30px;
+    display: flex;
+    justify-content: center;
+    font-size: 45px;
+    gap: 45px;
+    color: rgb(0, 128, 128);
+}
+
+.SignInUp_Icons i:hover{
+    color: rgb(3, 77, 77);
+    cursor: pointer;
+    transition-duration: 5s ease-in-out;
+}
+
+.SignInUp_link{
+    text-align: center;
+    font-size: 15px;
+    line-height: 2px;
+    padding-top: 20px;
+}
+
+.SignInUp_link a{
+    color: rgb(5, 101, 64);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.SignInUp_link a:hover{
+    color: green;
+    cursor: pointer;
+    transition-duration: 5s ease-in-out;
+}
+
+.parentContainer{
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    height: 100vh;
+}
+
+.asideTaskbar{
+    background-image: linear-gradient(to right, rgb(180, 176, 176), rgb(203, 198, 198));
+    height: 100vh;
+    padding-top: 35px;
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 20px;
+}
+
+.logo{
+    
+    transition: all 0.6s ease-out;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    padding-left: 20px;
+    gap: 15px;
+    color: rgb(0, 128, 128);
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.logo i{
+    font-size: 30px;
+}
+
+
+.middleLinks{
+    transition: all 0.6s ease-in-out;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    gap: 35px;
+    padding-top: 95px;
+    padding-left: 50px;
+}
+
+.middleLinks a,
+.endLinks a{
+    color: rgb(42, 42, 42);
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.middleLinks a:hover,
+.endLinks a:hover{
+    color: rgb(0, 128, 128);
+    cursor: pointer;
+    transition-duration: 5s ease-in-out;
+}
+
+.middleLinks i{
+    margin-right: 15px;
+}
+.endLinks{
+    display: flex;
+    /* flex-direction: column; */
+    /* justify-content: center; */
+    align-items: center;
+    /* gap: 10px; */
+    padding-top: 250px;
+    padding-left: 50px;
+}
+
+.endLinks i{
+    margin-right: 15px;
+    font-size: 25px;
+}
+
+/* .mainContent{
+    /* margin-left: 5px;_______________________________________________________ */
+    /* background-color: turquoise; */
+/* } */
+
+.navBar{
+    background-color: rgba(50, 53, 53, 0.242);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px;
+    border-radius: 25px;
+    margin: 8px 4px 8px 4px;
+}
+.navBar i{
+    font-size: 20px;
+}
+
+.headerSection a{
+    color: black;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.searchBar i{
+    font-size: 24px;
+}
+
+.navIcons{
+    display: flex;
+    gap: 20px;
+    padding-right: 20px;
+}
+
+.welcomeSection{
+    /* background-color: saddlebrown; */
+    padding: 10px;
+    border-radius: 20px;
+    margin: 0 10px 0 10px;
+    font-size: 15px;
+}
+
+.welcomeSection h1{
+    color: rgb(0, 128, 128);
+}
+
+.TasksImage{
+    width: 30%;
+    object-fit: cover;
+    margin-left: 10px;
+}
+
+
+.TodaysTasks{
+    background-color: rgba(135, 132, 132, 0.279);
+    display: flex;
+    align-items: center;
+    gap: 15rem;
+    border-radius: 20px;
+    padding: 0 40px 0 40px;
+    margin: 10px 10px 10px 10px;
+}
