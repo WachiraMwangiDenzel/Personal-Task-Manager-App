@@ -277,9 +277,8 @@ button:hover{
 }
 
 .TasksImage{
-    width: 30%;
+    width: 35%;
     object-fit: cover;
-    margin-left: 10px;
 }
 
 
@@ -291,4 +290,55 @@ button:hover{
     border-radius: 20px;
     padding: 0 40px 0 40px;
     margin: 10px 10px 10px 10px;
+}
+
+.tasksOverview{
+    line-height: 1.5;
+}
+
+.tasksOverviewButton{
+    margin: 20px 0 0 0;
+}
+
+
+.taskCards{
+    display:flex;
+    justify-content: space-around;
+    margin: 20px 10px 0 10px;
+    gap: 30px;
+    
+}
+
+.taskCard{
+    width: 40%;
+    background-color: rgba(135, 132, 132, 0.279);
+    padding: 30px ;
+    border-radius: 25px;
+    line-height: 1.5;
+    text-align: center;
+}
+
+.taskCard h2{
+    color: rgb(0, 128, 128);
+    font-size: 19px; 
+    
+}
+
+.taskCard i{
+    margin-right: 5px;
+    font-size: 20px;
+    font-weight: 500;
+
+}
+
+.ri-donut-chart-fill{
+    color: rgb(255, 165, 0);
+}
+
+.ri-close-circle-line{
+    color: rgb(255, 0, 0);
+}
+
+.ri-checkbox-circle-line{
+    color: rgb(0, 128, 0);
 }
