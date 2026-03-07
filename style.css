@@ -242,6 +242,7 @@ button:hover{
     padding: 8px;
     border-radius: 25px;
     margin: 8px 4px 8px 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
 }
 .navBar i{
     font-size: 20px;
@@ -290,6 +291,7 @@ button:hover{
     border-radius: 20px;
     padding: 0 40px 0 40px;
     margin: 10px 10px 10px 10px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
 }
 
 .tasksOverview{
@@ -312,13 +314,15 @@ button:hover{
 .taskCard{
     width: 40%;
     background-color: rgba(135, 132, 132, 0.279);
-    padding: 30px ;
+    padding: 25px 30px 30px 30px ;
     border-radius: 25px;
     line-height: 1.5;
     text-align: center;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.6);
 }
 
 .taskCard h2{
+    
     color: rgb(0, 128, 128);
     font-size: 19px; 
     
